@@ -1307,7 +1307,7 @@ def test_url(url,
     This function performs BFA testing on a single URL.
 
     Returns a list of findings.
-    Returns int > 0 if an exception occured.
+    Returns int > 0 if an exception occurred.
     """
 
     testedjar = queue.Queue() if not testedjar else testedjar
